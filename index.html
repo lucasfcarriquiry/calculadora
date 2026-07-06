@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+    <!--
+        2. Requerimientos de la Interfaz (UI)
+        Deberás construir el diseño en HTML y CSS (Tailwind recomendado) cumpliendo con la
+        siguiente estructura:
+        1. La Pantalla (Display): Un contenedor superior que mostrará los números a medida que se
+        ingresan y, finalmente, el resultado de la operación. Debe iniciar mostrando un 0.
+        2. Teclado Numérico: Botones independientes para los números del 0 al 9.
+        3. Teclado de Operaciones: Botones para las operaciones matemáticas clásicas: Sumar (+),
+        Restar (-), Multiplicar (*) y Dividir (/).
+        4. Botón de Ejecución: Un botón de Igual (=).
+        5. Botón de Limpieza: Un botón de Borrado Total (C o AC).
+    -->
+    
+    <div class="max-w-xs mx-auto rounded-lg p-4 bg-red-200" id="div-contendedorCentral">
+
+        <div class="m-3 rounded-m  text-black bg-gray-200" id="div-pantalla">
+            <p class = "text-center" id="parrafo-pantalla">
+                pantalla
+            </p>
+        </div>
+
+        <div class="display: grid grid-col-3 rounded-lg bg-green-200" id="div-tecladoNumerico">
+                    <button class="rounded p-4" id="btn-nroSiete">7</button>
+                    <button class="rounded p-4"  id="btn-nroOcho">8</button>
+                    <button class="rounded p-4" id="btn-nroNueve">9</button>
+                    <button class="rounded p-4" id="btn-nroCuatro">4</button>
+                    <button class="rounded p-4" id="btn-nroCinco">5</button>
+                    <button class="rounded p-4" id="btn-nroSeis">6</button>
+                    <button class="rounded p-4" id="btn-nroUno">1</button>
+                    <button class="rounded p-4" id="btn-nroDos">2</button>
+                    <button class="rounded p-4" id="btn-nroTres">3</button>
+                    <button class="rounded p-4 col-span-3" id="btn-nroCero">0</button>
+                    <button class="rounded p-4 row-span-2" id="btn-suma">+</button>
+                    <button class="rounded p-4" id="btn-resta">-</button>
+
+                    
+                    <button class="rounded p-4" id="btn-multiplicacion">*</button>
+                    <button class="rounded p-4" id="btn-division">/</button>
+                    <button class="rounded p-4 row-span-2" id="btn-igual">=</button>
+                    
+                    
+                    
+                    
+        </div>
+
+        
+
+                
+                
+    </div>
+    
+
+
+    <script src="app.js"></script>
+</body>
+</html>
